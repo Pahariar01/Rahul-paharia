@@ -1,0 +1,6 @@
+{
+  "name": "Offline Carrom",
+  "description": "A polished offline 2D Carrom board game featuring accurate physics, smooth drag aiming, Queen rules state machine, local PvP, and offline AI with adjustable difficulty.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
